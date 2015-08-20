@@ -12,11 +12,12 @@ The Search utility is instantiated with a latitude, longitude, range (kilometers
 
 ## Search Algorithm
 
-1. Find all latitudes in range (use 'haversine' formula)  
+1. Find all latitudes in range (use 'haversine' formula)   
 2. Find all Longitudes in range (use 'haversine' formula)   
    
-   If no lattitudes or longitudes in range, return empty list
-   
+    If no lattitudes or longitudes in range: return empty list    
+    Else:    
+    3.
 
 ## Database Schema
 
