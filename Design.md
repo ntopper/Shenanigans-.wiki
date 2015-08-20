@@ -1,3 +1,26 @@
+## API
+    
+### GET 
+
+#### Input:
+* Latitude
+* Longitude
+* Range
+* N (optional)    
+
+#### Output
+ JSON containing metadata and content from N closest Shenanigans to given Latitude/Longitude within given range
+
+### PUT
+
+#### Input:
+* Latitude
+* Longitude
+* Content
+* Expiration    
+
+#### Output
+ adds new entry to corresponding tables, returns server status. 
 
 ## Class Diagram
 
