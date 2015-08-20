@@ -11,13 +11,23 @@ Each Shenanigan has a Content attribute, which holds a JSON string, as well as a
 The Search utility is instantiated with a latitude, longitude, range (kilometers) and N, the number of entries to fetch (optional). getShenanigans() returns a list of up to N (or the maximum defined in the configuration) Shenanigan models.  
 
 ## Search Algorithm
+   
+Given a latitude, longitude, range, and N:   
 
 1. Find all latitudes in range (use 'haversine' formula)   
-2. Find all Longitudes in range (use 'haversine' formula)   
-   
-    If no lattitudes or longitudes in range: return empty list    
-    Else:    
-    3.
+2. Find all longitudes in range (use 'haversine' formula)   
+3. If any latitudes and longitudes in range    
+    4. Sort all lat/long pairs by distance    
+    5. For each lat/long pair:    
+        6. Join: (LattitudeList where latitude = latitude) and (LongitudeList where longitude = longitude)    
+        7. Sort results by newest    
+        8. For each ShenaniganID    
+            if result list length < N:    
+                9. Add Shenanigan to result list    
+            else:    
+                9. break    
+10. Return result List
+    
 
 ## Database Schema
 
