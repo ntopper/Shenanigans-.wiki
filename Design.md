@@ -12,10 +12,11 @@ The Search utility is instantiated with a latitude, longitude, range (kilometers
 
 ## Search Algorithm
 
-1. Find Nearest Latitude
-2. Find Nearest Longitude   
-   If Nearest Latitude/Longitude pair is out of range (use 'haversine' formula), return empty list
-3.
+1. Find all latitudes in range (use 'haversine' formula)  
+2. Find all Longitudes in range (use 'haversine' formula)   
+   
+   If no lattitudes or longitudes in range, return empty list
+   
 
 ## Database Schema
 
