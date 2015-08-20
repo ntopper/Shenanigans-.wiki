@@ -8,7 +8,7 @@ LatitudeList and LongitudeList associate a latitude or longitude with a set of S
   
 Each Shenanigan has a Content attribute, which holds a JSON string, as well as a time stamp specifying when the entry was created and when the entry is to be depreciated. 
     
-The Search utility is instantiated with a latitude, longitude, range (kilometers) and N, the number of entries to fetch (optional). getShenanigan () returns a list of up to N (or the maximum defined in the configuration) Shenanigan models.  
+The Search utility is instantiated with a latitude, longitude, range (kilometers) and N, the number of entries to fetch (optional). getShenanigans() returns a list of up to N (or the maximum defined in the configuration) Shenanigan models.  
 
 ## Database Schema
 
