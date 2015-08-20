@@ -10,6 +10,13 @@ Each Shenanigan has a Content attribute, which holds a JSON string, as well as a
     
 The Search utility is instantiated with a latitude, longitude, range (kilometers) and N, the number of entries to fetch (optional). getShenanigans() returns a list of up to N (or the maximum defined in the configuration) Shenanigan models.  
 
+## Search Algorithm
+
+1. Find Nearest Latitude
+2. Find Nearest Longitude
+   If Nearest Latitude/Longitude pair is out of range (use 'haversine' formula), return empty list
+3.
+
 ## Database Schema
 
 ![](http://i.imgur.com/e8Z9Oup.png)
